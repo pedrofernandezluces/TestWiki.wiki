@@ -19,7 +19,7 @@
 
 - Consulta de comprobación de memorias
 
-```
+```sql
 SELECT  
 	 EC.ID_EQUIPO_COMUNICACION,  
         S.ID_SENAL,   
