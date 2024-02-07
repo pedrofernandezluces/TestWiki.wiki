@@ -1,6 +1,6 @@
 # DELTA_ASCII,  DELTA
 
-## Descripción del formato de la memoria
+- Descripción del formato de la memoria
 
   Empieza por M o D y un entero, o es un entero
 (Algunas memorias tienen espacios al inicio y/o al final)
@@ -17,7 +17,7 @@
 * 13449
 * 01117
 
-## Consulta de comprobación de memorias
+- Consulta de comprobación de memorias
 
 SELECT  
 *	 *EC.ID_EQUIPO_COMUNICACION,  
