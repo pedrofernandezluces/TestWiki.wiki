@@ -4,18 +4,18 @@
 
   Empieza por M o D y un entero, o es un entero
 (Algunas memorias tienen espacios al inicio y/o al final)
--- D1313
--- d3485
--- M1072
--- m2300
--- 47827
--- 49243
--- 42154
--- 41319
--- 40084
--- 01114
--- 13449
--- 01117
+ D1313
+ d3485
+ M1072
+ m2300
+ 47827
+ 49243
+ 42154
+ 41319
+ 40084
+ 01114
+ 13449
+ 01117
 
 - Consulta de comprobación de memorias
 
