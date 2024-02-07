@@ -1,2 +1,2 @@
 Welcome to the TestWiki wiki!
-[[Link Text|Sección1]]
+[[Link Text|Sección 1]]
